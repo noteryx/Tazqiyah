@@ -1,0 +1,17 @@
+{
+  "name": "Tazqiyah",
+  "short_name": "Tazqiyah",
+  "description": "Ad-free Islamic Companion App - Quran, Hadith, Prayer Times, Books & Reel Recorder",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#0B3C2B",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

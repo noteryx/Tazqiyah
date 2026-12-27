@@ -1,0 +1,20 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/download"
+  to = "/downloads/Tazqiyah-1.0.apk"
+  status = 302
+
+[[redirects]]
+  from = "/download-app"
+  to = "/downloads/Tazqiyah-1.0.apk"
+  status = 302
+
+[[headers]]
+  for = "/downloads/*.apk"
+  [headers.values]
+    Content-Disposition = "attachment; filename=\"Tazqiyah-1.0.apk\""
+    Content-Type = "application/vnd.android.package-archive"
